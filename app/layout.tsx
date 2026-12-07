@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Barlow_Condensed, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { SiteFooter } from "./components/site-footer";
 import { SiteNav } from "./components/site-nav";
 
@@ -53,6 +54,7 @@ export default function RootLayout({
         <SiteNav />
         <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-12 md:px-8">{children}</main>
         <SiteFooter />
+        <Analytics />
       </body>
     </html>
   );
