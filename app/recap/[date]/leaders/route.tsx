@@ -101,7 +101,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ date: s
                       color: OG_COLORS.text,
                     }}
                   >
-                    {t.player.replace(/[\u200B-\u200D\u2060\uFEFF\u00AD]/g, "").replace(/\s+/g, " ").trim()}
+                    {t.player.replace(/ /g, "\u00A0")}
                   </div>
                 </div>
                 {COLS.map((c) => {
